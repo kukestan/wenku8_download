@@ -82,7 +82,7 @@ start_time = time.time()
 # 起始的 id 编号
 start_id = 1
 # 循环次数 3863
-loop_count = 4000
+loop_count = 4329
 # 清空日志
 with open('log.txt', 'w', encoding='utf-8') as f:
     pass
